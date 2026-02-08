@@ -1,0 +1,17 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Compiled binaries
+*.elf
+*.hex
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python (future)
+__pycache__/
+*.pyc
+
+.vscode
